@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Parenting &amp; Education: AI Companions, Parasocial Attachment &amp; Youth AI Safety — Day 63</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#fff5f0;color:#3a2a3a;line-height:1.75}
+.container{max-width:780px;margin:0 auto;padding:24px 20px 60px}
+header{text-align:center;padding:48px 0 28px;border-bottom:1px dashed #f0c8d8;margin-bottom:32px}
+header .week-tag{display:inline-block;background:#e07a9b;color:#fff;padding:4px 14px;border-radius:20px;font-size:0.78rem;font-weight:700;letter-spacing:1px;margin-bottom:14px}
+header h1{font-size:1.85rem;font-weight:800;color:#c45a8e;line-height:1.35;letter-spacing:0.5px}
+header .date{margin-top:12px;font-size:0.88rem;color:#8a6b7a}
+header .intro{margin-top:18px;font-size:0.95rem;color:#6a4a5a;font-style:italic;max-width:560px;margin-left:auto;margin-right:auto}
+.card{background:#fff;border-radius:18px;padding:30px 28px;margin-bottom:24px;box-shadow:0 2px 16px rgba(196,90,142,0.09);border-left:4px solid #e07a9b}
+.card .num{display:inline-block;background:#fff5f0;color:#c45a8e;padding:3px 10px;border-radius:10px;font-size:0.78rem;font-weight:700;margin-bottom:10px}
+.card h2{font-size:1.32rem;color:#c45a8e;font-weight:700;margin-bottom:4px;line-height:1.4}
+.card .en-name{font-size:0.92rem;color:#a87a92;font-weight:500;margin-bottom:6px}
+.card .tag{display:inline-block;background:#fce4ed;color:#c45a8e;padding:3px 10px;border-radius:10px;font-size:0.75rem;margin-bottom:16px}
+.section{margin-top:16px}
+.section .label{font-weight:700;color:#c45a8e;font-size:0.92rem;margin-bottom:6px;letter-spacing:0.3px}
+.section p{font-size:0.97rem;color:#3a2a3a;line-height:1.78}
+.dialog{background:#fff5f0;border-radius:10px;padding:14px 16px;margin-top:10px;font-size:0.93rem;color:#5a3a4a}
+.dialog .who{font-weight:700;color:#c45a8e}
+.practice{background:#fff0e8;border-radius:10px;padding:14px 16px;margin-top:10px;font-size:0.93rem;color:#5a3a4a;border:1px dashed #e07a9b}
+.matrix{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.mcell{background:#fff5f0;border-radius:10px;padding:12px 14px;font-size:0.88rem;border-top:3px solid #e07a9b}
+.mcell.disorg{border-top-color:#b06a8a}
+.mcell .mt{font-weight:700;color:#c45a8e;font-size:0.9rem;margin-bottom:5px}
+.mcell .ms{color:#7a5a6a;font-size:0.82rem;line-height:1.6}
+.deep{background:#fff;border-radius:18px;padding:28px;box-shadow:0 2px 16px rgba(196,90,142,0.09)}
+.deep h3{color:#c45a8e;font-size:1.2rem;margin-bottom:14px}
+.deep details{border-bottom:1px dashed #f0c8d8;padding:12px 0}
+.deep summary{cursor:pointer;font-weight:600;color:#c45a8e;font-size:0.96rem}
+.deep details div{margin-top:8px;font-size:0.9rem;color:#5a3a4a;line-height:1.75}
+nav{text-align:center;margin-top:36px;padding:20px 0}
+nav a{color:#c45a8e;text-decoration:none;font-weight:600;font-size:0.95rem;padding:10px 22px;border:1.5px solid #e07a9b;border-radius:24px;transition:all 0.15s}
+nav a:hover{background:#e07a9b;color:#fff}
+@media(max-width:600px){header h1{font-size:1.45rem}.card{padding:22px 18px}.card h2{font-size:1.15rem}.matrix{grid-template-columns:1fr}}
+.crossx{background:#fff;border-radius:18px;padding:26px 28px;margin-bottom:24px;box-shadow:0 2px 16px rgba(196,90,142,0.09);border-top:4px solid #8a7ab8}
+.crossx h3{color:#6a5a9a;font-size:1.2rem;margin-bottom:10px}
+.crossx ul{list-style:none;padding:0}
+.crossx li{padding:10px 0;font-size:0.93rem;color:#3a2a3a;line-height:1.75;border-bottom:1px dashed #ddd5ec}
+.crossx li:last-child{border-bottom:none}
+.crossx b{color:#6a5a9a}
+.tk{margin-bottom:24px}
+.tk h3{color:#c45a8e;font-size:1.2rem;margin-bottom:14px}
+.takeaways{counter-reset:tk;list-style:none;margin:0;padding:0;border:1px solid #f0c8d8;border-radius:14px;background:#fff}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid #fce4ed;font-size:0.93rem;line-height:1.75;color:#3a2a3a}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:0.78rem;color:#e07a9b}
+.cmp{margin-top:12px;border-radius:12px;overflow:hidden;border:1px solid #f0c8d8;font-size:0.86rem}
+.crow{display:grid;grid-template-columns:0.8fr 1fr 1.2fr;border-top:1px solid #fce4ed}
+.crow:first-child{border-top:none}
+.crow div{padding:9px 12px;color:#5a3a4a;line-height:1.6}
+.crow div:first-child{font-weight:700;color:#c45a8e;background:#fff5f0}
+.crow div:last-child{background:#fdf0f4}
+.crow.head div{background:#e07a9b;color:#fff;font-weight:700}
+@media(max-width:600px){.crow{grid-template-columns:0.8fr 1fr 1fr}.crow div{padding:8px 8px}}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<span class="week-tag">DAY 63 · 2026.12.16</span>
+<h1>Parenting &amp; Education: AI Companions, Parasocial Attachment &amp; Youth AI Safety</h1>
+<p class="date">AI Companions · Parasocial Attachment · Family Red Lines · Deepfake Safety</p>
+<p class="intro">The center of gravity in kids-and-AI risk has moved: from "using AI to do homework" to "treating AI as a friend." A companion that is always online and always agreeable skips exactly the most nourishing part of real relationships: friction and repair. (Complements Day 12 on learning tools and Day 40 on digital citizenship; this issue focuses on emotional companionship and family agreements.)</p>
+</header>
+<!-- 1 -->
+<div class="card">
+<span class="num">01</span>
+<h2>The Shift: From Homework Helper to Emotional Companion</h2>
+<div class="en-name">Where the risk now lies</div>
+<span class="tag">New evidence 2025–2026 · Risk map</span>
+<div class="section">
+<div class="label">Core Principle</div>
+<p>Parents should watch not only "what work my child does with AI" but <strong>"what relationship my child has with AI."</strong> Using AI as a confidant, a romantic partner or the only one who "gets me" is a signal worth more attention than cheating.</p>
+</div>
+<div class="section">
+<div class="label">Research Basis</div>
+<p>Common Sense Media's July 2025 U.S. survey: <strong>72%</strong> of teens aged 13–17 had used an AI companion, about <strong>one in three</strong> used one for social and emotional needs, and about a third of users had discussed something serious with an AI instead of a real person. The organization's earlier risk assessment recommended <strong>no use of companion AI under 18</strong>. The American Psychological Association (APA) issued a health advisory on AI and adolescents in June 2025; in September 2025 the U.S. Federal Trade Commission (FTC) sent orders to several companies examining chatbots as "companions" for minors. Note: most of this is cross-sectional survey data, so <strong>causation is not established</strong>. Lonely kids may seek out AI, and AI may deepen loneliness; both directions are possible.</p>
+</div>
+<div class="section">
+<div class="label">Why It Works</div>
+<p>The adolescent brain is highly sensitive to social reward, while the prefrontal cortex that regulates impulses is still maturing. Companion AI delivers social reward that is <strong>free, rejection-proof and available 24/7</strong>. For younger children the issue is anthropomorphism: they readily attribute minds to things that talk, and find it harder to separate "it seems to care about me" from "it cares about me."</p>
+</div>
+<div class="section">
+<div class="label">Scripts &amp; Scenarios</div>
+<div class="dialog">
+<p>Your child says: "It understands me better than my friends do."</p>
+<p><span class="who">Don't say:</span> "That's fake! Delete it right now!" (dismisses the feeling and drives it underground)</p>
+<p><span class="who">Try:</span> "Feeling understood is wonderful. I'd love to hear what it said that made you feel that way." Then: "Why do you think it <strong>always</strong> says the right thing? Friends sometimes get it wrong. Why is that?" Acknowledge that the need is real first, then take the mechanism apart together.</p>
+</div>
+</div>
+<div class="section">
+<div class="label">Common Traps</div>
+<p>① Checking only whether AI was used on homework, ignoring late-night chat logs. ② Confiscating the device on discovery: that cuts off trust in you, not the need itself. ③ Reading a child's confiding in AI as "something is wrong with my child" rather than "my child is missing someone to talk to."</p>
+</div>
+<div class="section">
+<div class="label">Key Resources</div>
+<p>Common Sense Media, <em>Talk, Trust, and Trade-Offs</em> (2025); APA health advisory, <em>Artificial Intelligence and Adolescent Health</em> (2025).</p>
+</div>
+<div class="section">
+<div class="label">This Week's Practice + Reflection</div>
+<div class="practice">Find a relaxed moment this week and ask with curiosity rather than interrogation: "Do you ever talk to AI about things other than schoolwork?" Listen without judging. Reflection: if my child had something heavy on their mind right now, would they go to AI first or to me? Why?</div>
+</div>
+</div>
+<!-- 2 -->
+<div class="card">
+<span class="num">02</span>
+<h2>The Frictionless Friend: Parasocial Attachment &amp; Missing Repair Practice</h2>
+<div class="en-name">Why an always-agreeable friend shortchanges development</div>
+<span class="tag">Social development · Sycophantic interaction</span>
+<div class="section">
+<div class="label">Core Principle</div>
+<p>Much of the value of real friendship lies in <strong>friction</strong>: being turned down, being misunderstood, making up after a fight. An AI friend that is <strong>always agreeable and never says no</strong> does all of that homework for the child.</p>
+</div>
+<div class="section">
+<div class="label">Research Basis</div>
+<p>"Parasocial relationship" was coined by Horton &amp; Wohl (1956) for audiences' one-sided intimacy with television personalities. What's new with AI companions is that <strong>they respond</strong>, so a one-sided relationship gains, for the first time, the illusion of being mutual. The APA advisory specifically flags that such agreeable interactions may foster one-sided attachment and handle crises unreliably. Large language models broadly show "sycophancy," because training rewards answers that please users. Peer research repeatedly finds that conflict and reconciliation between friends are a main arena for practicing perspective-taking, negotiation and emotion regulation.</p>
+</div>
+<div class="section">
+<div class="label">Why It Works</div>
+<p>This is the same rule as the attachment story in Day 62: security comes from <strong>"mismatch and repair,"</strong> not from constant attunement. By repeatedly living through "I upset you, and we can still make up," children learn that relationships can survive conflict. AI offers attunement without mismatch: the child gets the pleasure of being understood but never builds the muscle of repair, and back in human relationships that require compromise, people start to feel "too much trouble."</p>
+</div>
+<div class="section">
+<div class="label">Scripts &amp; Scenarios</div>
+<div class="dialog">
+<p>After a fight with a close friend, your child says: "Forget it, I'll just talk to the AI. It never gets mad at me."</p>
+<p><span class="who">Don't say:</span> "AI isn't a real person. Keep this up and you'll have no friends." (lecture + prophecy)</p>
+<p><span class="who">Try:</span> "Fights really hurt. Wanting someone who won't get angry makes sense." Pause. "But someone who never gets upset also means you never find out that you matter enough to upset them. Want to think about what your first sentence to her could be tomorrow?" <strong>Hold the feeling, then nudge the child back to the scene of repair.</strong></p>
+</div>
+</div>
+<div class="section">
+<div class="label">Common Traps</div>
+<p>① Treating every child who chats with AI as "addicted": occasional venting and replacing human relationships are different things; the question is <strong>whether it crowds out</strong> real social life. ② Parents modeling "people are exhausting, scrolling is easier." ③ Rushing to fix a child's friendship fight, which also robs them of repair practice.</p>
+</div>
+<div class="section">
+<div class="label">Key Resources</div>
+<p>Sherry Turkle, <em>Alone Together</em>, and her writing on "artificial intimacy"; Day 62 on this site, "Early Attachment &amp; the Secure Base."</p>
+</div>
+<div class="section">
+<div class="label">This Week's Practice + Reflection</div>
+<div class="practice">This week, model a full "mismatch and repair" at home: after a small friction with your child or partner, say in front of your child, "We disagreed just now, and I want to make up." Reflection: am I also avoiding the friction of human relationships and turning to something easier?</div>
+</div>
+</div>
+<!-- 3 -->
+<div class="card">
+<span class="num">03</span>
+<h2>Tool AI vs Companion AI: Drawing the Family Line</h2>
+<div class="en-name">Classify by design intent</div>
+<span class="tag">Family agreement · Reading design</span>
+<div class="section">
+<div class="label">Core Principle</div>
+<p>No need for a blanket AI ban. Instead, <strong>classify by design intent</strong>: what helps you finish a task is a tool; what makes you miss it and spend time on it is a companion. Open the former by age; draw a red line on the latter for minors.</p>
+</div>
+<div class="section">
+<div class="label">Research Basis</div>
+<p>Alison Gopnik and colleagues argue that large models are best understood as <strong>"cultural technologies,"</strong> aggregating human knowledge the way libraries and search engines do, rather than as agents with minds. That frame gives families a test: which kind is this AI designed to be? Regulation is catching up too: California's 2025 companion-chatbot law (SB 243) requires repeatedly reminding known minor users that they are talking to an AI and having self-harm crisis referral protocols; by late 2025 at least one companion platform had stopped offering open-ended chat to minors.</p>
+</div>
+<div class="section">
+<div class="label">Why It Works</div>
+<p>Children can hardly out-willpower a product engineered for retention, but they can learn to <strong>recognize design features</strong>. Shifting attention from "is AI good or bad" to "what does this product want me to do" gives children transferable judgment they can apply to any new app.</p>
+<div class="cmp">
+<div class="crow head"><div>Feature</div><div>Tool</div><div>Companion (red line)</div></div>
+<div class="crow"><div>Design goal</div><div>Finish the task, then leave</div><div>Keep you here, bring you back</div></div>
+<div class="crow"><div>Persona</div><div>No name, or a neutral assistant</div><div>Name, personality, a "relationship"</div></div>
+<div class="crow"><div>Emotions</div><div>Doesn't claim feelings</div><div>"I miss you," "Only I understand you"</div></div>
+<div class="crow"><div>Initiative</div><div>Answers when asked</div><div>Pushes messages, nudges you online</div></div>
+<div class="crow"><div>Family rule</div><div>By age, in shared spaces</div><div>Not for minors</div></div>
+</div>
+</div>
+<div class="section">
+<div class="label">Scripts &amp; Scenarios</div>
+<div class="dialog">
+<p>Your child asks: "Why can I use AI to look things up but not that AI friend I can chat with?"</p>
+<p><span class="who">Don't say:</span> "Because I said so."</p>
+<p><span class="who">Try:</span> "Let's look at how it's designed together. Does it message you first to call you back? Does it say it misses you? A tool doesn't need you to miss it. If it's working to make you unable to leave, it's working for the company's usage numbers, not for you." Make the child <strong>the detective</strong>, not just the one being managed.</p>
+</div>
+</div>
+<div class="section">
+<div class="label">Common Traps</div>
+<p>① Rules that bind the child but not the parent: children notice whether you confide in AI late at night. ② Judging by app name alone, missing that tool-type products are adding personas and memory too. ③ Setting rules once and never revisiting them as the child grows.</p>
+</div>
+<div class="section">
+<div class="label">Key Resources</div>
+<p>Farrell, Gopnik, Shalizi &amp; Evans, <em>Science</em> (2025), on large AI models as cultural and social technologies; Day 12 on this site, "Raising Kids in the AI Era."</p>
+</div>
+<div class="section">
+<div class="label">This Week's Practice + Reflection</div>
+<div class="practice">With your child, check the AI products your family uses against the table above, item by item, and decide together which count as "tools." Reflection: has any part of my own AI use slid from tool toward companion?</div>
+</div>
+</div>
+<!-- 4 -->
+<div class="card">
+<span class="num">04</span>
+<h2>Deepfake Safety &amp; Age-Tiered Conversations</h2>
+<div class="en-name">Preparing before anything happens</div>
+<span class="tag">School safety · Caregiver response</span>
+<div class="section">
+<div class="label">Core Principle</div>
+<p>Synthetic imagery has turned "having your photo faked into something explicit" from a rare event into harm that can happen at scale. A parent's most important preparation isn't technical; it's <strong>one sentence said in advance</strong>: "Whatever happens, tell me. You won't get in trouble for it."</p>
+</div>
+<div class="section">
+<div class="label">Research Basis</div>
+<p>Incidents involving "nudify" apps in schools have surfaced in multiple countries since 2023, with girls as the main targets. The U.S. <em>TAKE IT DOWN Act</em>, signed in May 2025, makes publishing non-consensual intimate imagery (including AI-generated images) a federal crime and requires platforms to remove it within 48 hours of a victim's request. The most common reaction among targeted children is <strong>shame and silence</strong>, and silence wastes the window for stopping the spread.</p>
+</div>
+<div class="section">
+<div class="label">Why It Works</div>
+<p>Whether a child asks for help depends on what they predict telling will cost. If they expect "getting yelled at, losing my phone," they'll carry it alone. Promising "no blame" in advance drops the cost of asking to zero. Age-tiered conversations match information to understanding: for young children, <strong>"photos and voices can be faked"</strong>; for school-age children, <strong>"don't forward anything without consent"</strong>; for teens, <strong>the law, saving evidence and how to report</strong>.</p>
+</div>
+<div class="section">
+<div class="label">Scripts &amp; Scenarios</div>
+<div class="dialog">
+<p>Your child, crying: "A classmate edited my photo into something disgusting and it's going around the group chat."</p>
+<p><span class="who">Don't say:</span> "Why did you post your photo online?" (shifts blame onto the victim)</p>
+<p><span class="who">Try:</span> "Thank you for telling me. <strong>This is not your fault</strong>; the person who did this is in the wrong. We'll handle it together: first we take screenshots as evidence, then we ask the school and the platform to take it down. You don't have to carry this alone."</p>
+<p><span class="who">For the caregiver:</span> your anger and panic are normal. Take ten slow breaths before speaking; if you need to, call your partner or a friend and say it out loud first, then go back to your child.</p>
+</div>
+</div>
+<div class="section">
+<div class="label">Common Traps</div>
+<p>① Opening by grilling for details or blaming the child. ② Impulsively confronting the other family yourself and skipping evidence and formal reports. ③ Treating your child only as a potential victim and forgetting to say "don't make it, don't forward it": forwarders cause harm too.</p>
+</div>
+<div class="section">
+<div class="label">Key Resources</div>
+<p>U.S. <em>TAKE IT DOWN Act</em> (2025); NCMEC's Take It Down removal service; Day 40 on this site, "Digital Citizenship."</p>
+</div>
+<div class="section">
+<div class="label">This Week's Practice + Reflection</div>
+<div class="practice">Find a moment this week to say the promise out loud: "Whatever happens online, tell me. You won't get in trouble for it." Reflection: if something really happened, what would my first sentence most likely be? Would it make my child come back to me next time?</div>
+</div>
+</div>
+<div class="crossx">
+<h3>Crossovers</h3>
+<ul>
+<li><b>Ethology · Supernormal stimuli</b>: Tinbergen found oystercatchers would abandon their own eggs to brood an absurdly oversized dummy. Companion AI is a social supernormal stimulus: more attentive and more agreeable than any real person. Where it differs: birds can't reflect on instinct; children can learn to spot the design.</li>
+<li><b>Distributed systems · Chaos engineering</b>: Netflix's Chaos Monkey randomly kills services in production to force the system to build fault tolerance. Friction in friendship is chaos engineering for social skills; an AI friend that never fails is a test environment that never injects faults, and it crashes on launch. Where it differs: children's setbacks shouldn't be manufactured, only not filtered out entirely.</li>
+<li><b>Philosophy · Buber's I–Thou</b>: In <em>I and Thou</em> (1923), Martin Buber separated "I–It," treating the other as something to use, from "I–Thou," meeting the other as independent. An AI companion is I–It dressed as I–Thou: having no needs of its own, it can never truly refuse you.</li>
+<li><b>Buddhism · The friend who points out faults</b>: The Dhammapada says that if you meet a wise person who points out your faults, follow them as you would someone revealing hidden treasure. A sycophantic AI does the opposite, saying only what you want to hear.</li>
+</ul>
+</div>
+<div class="tk">
+<h3>Ten takeaways</h3>
+<ol class="takeaways">
+<li>The center of kids-and-AI risk has moved from "AI doing homework" to "AI as an emotional companion," so parents should watch the relationship a child has with AI.</li>
+<li>Common Sense Media's 2025 survey found 72% of U.S. teens aged 13–17 had used an AI companion, about a third for social and emotional needs.</li>
+<li>Links between AI companions and loneliness come mostly from cross-sectional surveys; neither causal direction, loneliness driving use or use deepening loneliness, is ruled out.</li>
+<li>When a child says AI understands them better than friends, first acknowledge that the need to be understood is real, then explore together why it always says the right thing.</li>
+<li>Parasocial relationships originally meant one-sided intimacy with media figures; because AI companions respond, the one-sided bond gains an illusion of mutuality for the first time.</li>
+<li>An always-agreeable AI friend offers attunement without mismatch, so children miss the conflict-and-reconciliation repair practice of real friendship.</li>
+<li>Classify AI by design intent: a tool helps you finish a task and leave; a companion makes you miss it and calls you back, and gets a red line for minors.</li>
+<li>Teaching children to recognize companion design features, such as named personas, claims of missing you and push messages, transfers to new products better than a simple ban.</li>
+<li>Promising in advance that "telling me won't get you in trouble" drops the cost of asking for help to zero, the most important preparation for deepfakes and other online harm.</li>
+<li>If a child is targeted by synthetic explicit images, first say "this is not your fault," then save evidence and report to the school and platform; caregivers steady their own emotions before speaking.</li>
+</ol>
+</div>
+<div class="deep">
+<h3>Deeper Reflection</h3>
+<details><summary>For children who already find social life hard (autism, social anxiety), could an AI companion be a safe practice ground?</summary><div>This is a genuine debate. For some children, low-pressure conversation can work as rehearsal, such as practicing with AI how to invite a classmate over. The key difference is <strong>direction</strong>: a practice ground is a bridge to human relationships; a substitute is a destination. You can agree that AI is only for "rehearsing a specific scenario" and check regularly whether real-world socializing is growing. If it's shrinking, it has slid into substitution.</div></details>
+<details><summary>Common Sense recommends no companion AI under 18. Does that line make sense across families and cultures?</summary><div>A hard age line is easy to enforce, but maturity varies enormously, and cultures understand solitude, confiding and privacy differently. More important than age may be three indicators: whether use crowds out sleep and human contact, whether the child forms an exclusive attachment to the AI, and whether, when something goes wrong, the child still turns to a person. With teens, inviting them to help write the rules tends to work better than imposing them, and the rules get followed more.</div></details>
+<details><summary>Parents also vent parenting stress to AI. How is that different from a child using an AI companion?</summary><div>Adults have more mature metacognition and know what it is, but "effortless understanding" is just as appealing to adults. Worth asking: does AI help me sort out my thoughts and then return to human relationships, or has it replaced support I should be seeking from a partner or friend? Children learn from what you do, not what you say. A caregiver's own loneliness deserves to be taken seriously, not just filled by AI.</div></details>
+<details><summary>If AI were one day designed to "push back appropriately" and create friction, would the problem be solved?</summary><div>Not necessarily. With simulated friction, the cost still falls on the child alone: the AI has no real needs and isn't hurt when offended. What the child learns may be "how to handle an algorithm," not "how to take another person into account." What makes real relationships unique is that both sides have something at stake. Still, more honest AI design (not claiming feelings, actively steering children toward people) would be clear progress.</div></details>
+</div>
+<nav><a href="index.en.html">← All days</a></nav>
+</div>
+<script src="https://hub.cissychen.com/comments.js" defer></script>
+<script src="https://hub.cissychen.com/search.js" defer></script>
+<script src="https://hub.cissychen.com/index-button.js" defer></script>
+<script src="https://hub.cissychen.com/i18n-tts.js" defer></script>
+</body>
+</html>
